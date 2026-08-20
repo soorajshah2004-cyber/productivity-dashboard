@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Productivity Dashboard</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+    <main>
+
+        <section class="productivity-nav">
+
+            <h1>Productivity Dashboard</h1>
+            <div class="theme">
+                <h4>change theme</h4>
+                <div class="sun-img">
+                    <img src="./sun-line.svg" alt="">
+                </div>
+            </div>
+
+        </section>
+        
+        <section class="date-weather-conatiner">
+            <div class="date-container">
+                <h4 class="datetext" ></h4>
+                <h2 class="day-time" ></h2>
+                <h3 class="city" ></h3>
+            </div>
+            <div class="weather-container">
+                <h2 class="temperatue" ></h2>
+                <h3 class="weather-code" ></h3>
+                <h4 class="precipitation" ></h4>
+                <h4 class="humidity" ></h4>
+                <h4 class="wind" ></h4>
+            </div>
+
+        </section>
+
+        <section class="card-container">
+            <div class="card todo-list" id="0">
+                <h3>To Do List</h3>
+            </div>
+            <div class="card daily-planner" id="1">
+                <h3>Daily Planner</h3>
+            </div>
+            <div class="card motivation" id="2">
+                <h3>Motivation</h3>
+            </div>
+            <div class="card pomodoro-timer" id="3">
+                <h3>Pomodoro Timer</h3>
+            </div>
+            <div class="card daily-goals" id="4">
+                <h3>Daily Goals</h3>
+            </div>
+        </section>
+
+        <section class="card-fullpage todo-list-fullpage hidden">
+            <div class="card-heading">
+                <h1>Todo Page</h1>
+                <div class="close">close</div>
+            </div>
+            <div class="task-container">
+                <div class="add-task">
+                    <form action="">
+                        <input type="text" placeholder="Enter Task">
+                        <textarea name="" id="detail" placeholder="Enter Details"></textarea>
+                        <div class="mark-imp">
+                            <input type="checkbox" name="" id="check">
+                            <label for="check">Mark as Important</label>
+                        </div>
+                        <button>Add Task</button>
+                    </form>
+                </div>
+                <div class="all-task">
+
+                </div>
+            </div>
+        </section>
+
+        <section class="card-fullpage daily-planner-fullpage hidden">
+            <div class="card-heading">
+                <h1>Daily Planner Page</h1>
+                <div class="close">close</div>
+            </div>
+
+            <div class="day-planner">
+                <!-- <div class="day-planner-time">
+                    <p>6:00 - 7:00</p>
+                    <input class="text" type="text" name="" placeholder="...">
+                </div>
+                <div class="day-planner-time">
+                    <p>7:00 - 8:00</p>
+                    <input class="text" type="text" name="" placeholder="...">
+                </div> -->
+            </div>
+
+        </section>
+
+        <section class="card-fullpage motivation-fullpage hidden">
+            <div class="card-heading">
+                <h1>Motivation Page</h1>
+                <div class="close">close</div>
+            </div>
+            <div class="motivation-content">
+                <div class="motivation-container">
+                    <div class="motivation-heading">
+                        <h4>Quote Of The Day</h4>
+                        <img src="double-quotes.png" alt="">
+                    </div>
+                    <div class="motivation-line">
+                        <p></p>
+                    </div>
+                    <div class="motivation-footer">
+                        <h4></h4>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="card-fullpage pomodoro-timer-fullpage hidden">
+            <div class="card-heading">
+                <h1>Pomodoro Timer Page</h1>
+                <div class="close">close</div>
+            </div>
+
+            <div class="pomodoro-content">
+                <div class="pomodoro-container">
+                    <div class="pomodoro-heading">
+                        <div class="pomodoro pomodoro-pomo">pomodoro</div>
+                        <div class="pomodoro pomodoro-short">short break</div>
+                        <div class="pomodoro pomodoro-long">long break</div>
+                    </div>
+                    <h2>25:00</h2>
+                    <div class="pomodoro-buttons">
+                        <button type="button" class="start-btn pomodoro-btn">Start</button>
+                        <button type="button" class="pause-btn pomodoro-btn">Pause</button>
+                        <button type="button" class="reset-btn pomodoro-btn">Reset</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="card-fullpage daily-goals-fullpage hidden">
+            <div class="card-heading">
+                <h1>Daily Goals Page</h1>
+                <div class="close">close</div>
+            </div>
+
+            <div class="goals-container">
+                <div class="add-goals">
+                    <form action="">
+                        <input class="goal-input" type="text" placeholder="Enter Goals">
+                        <textarea name="" class="goal-details" placeholder="Enter Details"></textarea>
+                        <div class="mark-imp">
+                            <input type="checkbox" name="check" class="goal-check" id="check-goal">
+                            <label for="check-goal">Mark as Important</label>
+                        </div>
+                        <button>Add Goals</button>
+                    </form>
+                </div>
+                <div class="all-goals">
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

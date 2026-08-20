@@ -1,0 +1,725 @@
+:root {
+  --pri: #5E244E;
+  --sec: #AA1C41;
+  --ter: #FFE8B4;
+  --black: black;
+  --red: red;
+  --white: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: var(--pri);
+  color: var(--white);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+img {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  gap: 1rem;
+}
+
+.productivity-nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--sec);
+  border-radius: 10px;
+  width: 100%;
+}
+.productivity-nav h1 {
+  font-size: 1.5rem;
+}
+.productivity-nav .theme {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background-color: var(--white);
+  border: 2px solid var(--white);
+  border-radius: 20px;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+.productivity-nav .theme:active {
+  scale: 0.95;
+}
+.productivity-nav .theme .sun-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 2rem;
+  width: 2rem;
+  background-color: var(--white);
+  border-radius: 50%;
+}
+.productivity-nav .theme img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.productivity-nav .theme h4 {
+  color: var(--black);
+  font-size: 1rem;
+}
+
+.date-weather-conatiner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background-image: url("https://images.unsplash.com/photo-1595865749889-b37a43c4eba4?q=80&w=1556&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+}
+
+.card-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.card-container .card {
+  min-height: 15rem;
+  min-width: 12rem;
+  border-radius: 10px;
+  position: relative;
+  transition: all ease 0.2s;
+  cursor: pointer;
+}
+.card-container .card:active {
+  scale: 0.96;
+}
+.card-container .todo-list {
+  background-image: url("https://images.unsplash.com/photo-1670279975813-18a2e4f29d3f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTAxfHwzZCUyMGJhY2tncm91bmQlMjBpbWFnZXxlbnwwfHwwfHx8MA%3D%3D");
+  background-size: cover;
+}
+.card-container .daily-planner {
+  background-image: url("https://images.unsplash.com/photo-1687463221023-02f259da7d77?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+.card-container .motivation {
+  background-image: url("https://plus.unsplash.com/premium_photo-1667423711629-22f988419e47?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+.card-container .pomodoro-timer {
+  background-image: url("https://images.unsplash.com/photo-1731946933782-84da3ebc63f0?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+.card-container .daily-goals {
+  background-image: url("https://images.unsplash.com/photo-1659959104064-bf540e608ca0?q=80&w=415&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+.card-container h3 {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  font-weight: 500;
+  font-size: 1.3rem;
+}
+
+.card-fullpage {
+  width: 100%;
+  height: 100%;
+}
+.card-fullpage .card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+.card-fullpage h1 {
+  font-size: 2rem;
+}
+.card-fullpage .close {
+  background-color: var(--red);
+  border-radius: 10px;
+  font-size: 1.5rem;
+  padding: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.card-fullpage .close:active {
+  scale: 0.96;
+}
+
+.todo-list-fullpage {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: var(--pri);
+}
+.todo-list-fullpage .task-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  gap: 1rem;
+}
+.todo-list-fullpage .task-container .add-task {
+  height: 100%;
+  min-height: 60vh;
+  border-radius: 20px;
+  background-color: var(--sec);
+}
+.todo-list-fullpage .task-container form {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 1rem;
+  height: 100%;
+}
+.todo-list-fullpage .task-container form input {
+  padding: 0.5rem;
+  background-color: var(--ter);
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+}
+.todo-list-fullpage .task-container form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  height: 60%;
+  background-color: var(--ter);
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+}
+.todo-list-fullpage .task-container form .mark-imp {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+  justify-content: start;
+  font-size: 1.5rem;
+  padding: 0.5rem;
+}
+.todo-list-fullpage .task-container form .mark-imp input {
+  cursor: pointer;
+  scale: 1.5;
+}
+.todo-list-fullpage .task-container button {
+  padding: 0.5rem;
+  background-color: orange;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+  cursor: pointer;
+}
+.todo-list-fullpage .task-container button:active {
+  scale: 0.95;
+}
+
+.all-task {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 20px;
+  background-color: var(--sec);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  overflow: auto;
+}
+.all-task .task {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: var(--ter);
+  border-radius: 10px;
+}
+.all-task .task h5 {
+  color: var(--black);
+  font-size: 1.5rem;
+}
+.all-task .task h5 span {
+  color: var(--white);
+  font-size: 1rem;
+  background-color: var(--red);
+  border-radius: 10px;
+  padding: 0.2rem 0.5rem;
+}
+.all-task .task h5 span.true {
+  opacity: 1;
+}
+.all-task .task h5 span.false {
+  opacity: 0;
+}
+.all-task .task Button {
+  padding: 0.5rem 1rem;
+  background-color: green;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: var(--white);
+  cursor: pointer;
+  font-size: 1.5rem;
+  width: 100%;
+}
+.all-task .task Button:active {
+  scale: 0.95;
+}
+
+.daily-planner-fullpage {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: var(--pri);
+}
+.daily-planner-fullpage .day-planner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 60vh;
+  border-radius: 20px;
+  padding: 1rem;
+  gap: 1rem;
+  background-color: var(--sec);
+  overflow: auto;
+}
+.daily-planner-fullpage .day-planner .day-planner-time {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  background-color: var(--ter);
+  color: black;
+  border-radius: 10px;
+}
+.daily-planner-fullpage .day-planner .day-planner-time p {
+  padding-inline: 1rem;
+}
+.daily-planner-fullpage .day-planner .day-planner-time .text {
+  width: 100%;
+  background-color: var(--ter);
+  border: none;
+  outline: none;
+  padding-inline: 1rem;
+  font-size: 1.5rem;
+}
+
+.motivation-fullpage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.motivation-fullpage .motivation-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.motivation-fullpage .motivation-container h4 {
+  font-size: 1.5rem;
+  text-align: center;
+  background-color: var(--sec);
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+}
+.motivation-fullpage .motivation-container p {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--black);
+  font-weight: 700;
+}
+.motivation-fullpage .motivation-container {
+  width: 90%;
+  min-height: 30%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+  gap: 2rem;
+  border-radius: 20px;
+  border: 5px solid var(--sec);
+  background-color: var(--ter);
+}
+.motivation-fullpage .motivation-container .motivation-heading {
+  width: 100%;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+.motivation-fullpage .motivation-container .motivation-heading img {
+  width: 2rem;
+  height: 2rem;
+  opacity: 0.5;
+  color: grey;
+}
+.motivation-fullpage .motivation-container .motivation-footer {
+  background-color: var(--sec);
+  border-radius: 10px;
+  align-self: end;
+}
+
+.pomodoro-timer-fullpage .pomodoro-content {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.pomodoro-timer-fullpage .pomodoro-content .pomodoro-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid var(--ter);
+  background-color: var(--sec);
+  border-radius: 20px;
+  gap: 1rem;
+  padding: 1rem;
+}
+.pomodoro-timer-fullpage .pomodoro-content h2 {
+  font-size: 6rem;
+}
+.pomodoro-timer-fullpage .pomodoro-content .pomodoro-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.pomodoro-timer-fullpage .pomodoro-content .pomodoro-heading .pomodoro {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--white);
+  border-radius: 50px;
+  font-size: 2rem;
+  color: black;
+  font-weight: 500;
+  background-color: var(--ter);
+  cursor: pointer;
+}
+.pomodoro-timer-fullpage .pomodoro-content .pomodoro-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.pomodoro-timer-fullpage .pomodoro-content .pomodoro-buttons .pomodoro-btn {
+  padding: 0.5rem 1rem;
+  font-size: 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  font-weight: 700;
+  background-color: var(--ter);
+}
+.pomodoro-timer-fullpage .pomodoro-content .pomodoro-buttons .pomodoro-btn:active {
+  scale: 0.95;
+}
+
+.daily-goals-fullpage {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: var(--pri);
+}
+.daily-goals-fullpage .goals-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  gap: 1rem;
+}
+.daily-goals-fullpage .goals-container .add-goals {
+  height: 100%;
+  min-height: 60vh;
+  border-radius: 20px;
+  background-color: var(--sec);
+}
+.daily-goals-fullpage .goals-container form {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 1rem;
+  height: 100%;
+}
+.daily-goals-fullpage .goals-container form input {
+  padding: 0.5rem;
+  background-color: var(--ter);
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+}
+.daily-goals-fullpage .goals-container form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  height: 60%;
+  background-color: var(--ter);
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+}
+.daily-goals-fullpage .goals-container form .mark-imp {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+  justify-content: start;
+  font-size: 1.5rem;
+  padding: 0.5rem;
+}
+.daily-goals-fullpage .goals-container form .mark-imp input {
+  cursor: pointer;
+  scale: 1.5;
+}
+.daily-goals-fullpage .goals-container button {
+  padding: 0.5rem;
+  background-color: orange;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+  cursor: pointer;
+}
+.daily-goals-fullpage .goals-container button:active {
+  scale: 0.95;
+}
+.daily-goals-fullpage .goals-container .all-goals {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 20px;
+  background-color: var(--sec);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  overflow: auto;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: var(--ter);
+  border-radius: 10px;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal h5 {
+  color: var(--black);
+  font-size: 1.5rem;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal h5 span {
+  color: var(--white);
+  font-size: 1rem;
+  background-color: var(--red);
+  border-radius: 10px;
+  padding: 0.2rem 0.5rem;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal h5 span.true {
+  opacity: 1;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal h5 span.false {
+  opacity: 0;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal Button {
+  padding: 0.5rem 1rem;
+  background-color: green;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: var(--white);
+  cursor: pointer;
+  font-size: 1.5rem;
+  width: 100%;
+}
+.daily-goals-fullpage .goals-container .all-goals .goal Button:active {
+  scale: 0.95;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  .productivity-nav {
+    flex-direction: row;
+  }
+  .productivity-nav h1 {
+    font-size: 2rem;
+  }
+  .productivity-nav .theme h4 {
+    font-size: 1.5rem;
+  }
+  .date-weather-conatiner {
+    flex-direction: row;
+    padding: 2rem;
+    text-align: start;
+  }
+  .date-weather-conatiner h2 {
+    font-size: 3rem;
+  }
+  .date-weather-conatiner h3 {
+    font-size: 2rem;
+  }
+  .date-weather-conatiner h4 {
+    font-size: 1.5rem;
+  }
+  main {
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  .motivation-fullpage .motivation-container {
+    width: 65%;
+  }
+  .pomodoro-timer-fullpage .pomodoro-content .pomodoro-heading {
+    flex-direction: row;
+  }
+  .pomodoro-timer-fullpage .pomodoro-content .pomodoro-buttons {
+    flex-direction: row;
+  }
+}
+@media (min-width: 1200px) {
+  main {
+    padding: 2rem;
+    gap: 2rem;
+  }
+  .date-weather-conatiner h2 {
+    font-size: 5rem;
+  }
+  .date-weather-conatiner h3 {
+    font-size: 2rem;
+  }
+  .date-weather-conatiner h4 {
+    font-size: 1.5rem;
+  }
+  .card-fullpage h1 {
+    font-size: 4rem;
+  }
+  .card-fullpage h4 {
+    font-size: 1.5rem;
+  }
+  .card-container {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2rem;
+  }
+  .todo-list-fullpage {
+    gap: 2rem;
+  }
+  .todo-list-fullpage .task-container {
+    flex-direction: row;
+  }
+  .todo-list-fullpage .task-container .add-task {
+    width: 30%;
+    height: 75vh;
+  }
+  .todo-list-fullpage .task-container .all-task {
+    width: 70%;
+    height: 75vh;
+  }
+  .todo-list-fullpage .task-container .all-task .task {
+    flex-direction: row;
+  }
+  .todo-list-fullpage .task-container .all-task .task button {
+    width: -moz-fit-content;
+    width: fit-content;
+    padding: 0.5rem 2rem;
+  }
+  .daily-planner-fullpage .day-planner {
+    flex-direction: row;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .daily-planner-fullpage .day-planner .day-planner-time {
+    width: 49%;
+  }
+  .motivation-fullpage .motivation-container {
+    width: 50%;
+  }
+  .pomodoro-timer-fullpage .pomodoro-content .pomodoro-heading {
+    flex-direction: row;
+  }
+  .pomodoro-timer-fullpage .pomodoro-content .pomodoro-buttons {
+    flex-direction: row;
+  }
+  .pomodoro-timer-fullpage .pomodoro-content h2 {
+    font-size: 7rem;
+  }
+  .daily-goals-fullpage {
+    gap: 2rem;
+  }
+  .daily-goals-fullpage .goals-container {
+    flex-direction: row;
+  }
+  .daily-goals-fullpage .goals-container .add-goals {
+    width: 30%;
+    height: 75vh;
+  }
+  .daily-goals-fullpage .goals-container .all-goals {
+    width: 70%;
+    height: 75vh;
+  }
+  .daily-goals-fullpage .goals-container .all-goals .goal {
+    flex-direction: row;
+  }
+  .daily-goals-fullpage .goals-container .all-goals .goal button {
+    width: -moz-fit-content;
+    width: fit-content;
+    padding: 0.5rem 2rem;
+  }
+}/*# sourceMappingURL=style.css.map */
